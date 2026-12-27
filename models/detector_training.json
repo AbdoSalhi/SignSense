@@ -1,0 +1,37 @@
+{
+  "args": {
+    "model": "detector",
+    "data": "data",
+    "output": "models",
+    "epochs": 60,
+    "batch": 8,
+    "lr": 0.001,
+    "size": 640,
+    "seed": 42,
+    "device": "auto",
+    "resume": null
+  },
+  "source": "Ultralytics YOLO11n COCO pretrained, fine-tuned single class on GTSDB development split",
+  "checkpoint": "C:\\Users\\Salhi.abderrahmane\\Desktop\\SignSense\\runs\\detect\\signsense\\weights\\best.pt",
+  "data_manifest_sha256": "eaa323619303c4c8eaeaf75b14d5370df0b9b7a97534e446f524f2fdef80091a",
+  "split": {
+    "boxes": {
+      "train": 712,
+      "val": 140,
+      "test": 361
+    },
+    "background_images": {
+      "train": 63,
+      "val": 31,
+      "test": 65
+    },
+    "image_counts": {
+      "train": 480,
+      "val": 120,
+      "test": 300
+    },
+    "seed": 42,
+    "split": "Official 0..599 development / 600..899 test; development grouped in adjacent blocks of 30. Sequence independence not guaranteed."
+  },
+  "license": "AGPL-3.0; dataset rights separate"
+}

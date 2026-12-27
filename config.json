@@ -1,0 +1,13 @@
+{
+  "detector": "models/detector.pt",
+  "classifier": "models/classifier.pt",
+  "device": "auto",
+  "detector_threshold": 0.35,
+  "classifier_threshold": 0.75,
+  "margin_threshold": 0.15,
+  "detector_size": 640,
+  "language": "fr",
+  "smoothing": 0.6,
+  "track_iou": 0.3,
+  "track_max_age": 8
+}

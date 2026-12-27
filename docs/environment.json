@@ -1,0 +1,26 @@
+{
+  "python": "3.12.10",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "logical_cpus": 24,
+  "free_disk_gb": 208.4,
+  "packages": {
+    "torch": true,
+    "torchvision": true,
+    "cv2": true,
+    "PIL": true,
+    "ultralytics": true,
+    "tkinter": true,
+    "sklearn": true,
+    "matplotlib": true
+  },
+  "ram_gb": 31.4,
+  "torch_version": "2.7.1+cu128",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "nvidia_smi": "NVIDIA GeForce RTX 5080 Laptop GPU, 16303 MiB, 621.01",
+  "models": {
+    "detector": false,
+    "classifier": false
+  }
+}

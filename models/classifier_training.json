@@ -1,0 +1,548 @@
+{
+  "architecture": "mobilenet_v3_small",
+  "epoch": 14,
+  "best_val_accuracy": 0.9681992337164751,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4590503756824607,
+      "train_accuracy": 0.8605436757066828,
+      "val_loss": 0.42151142029712596,
+      "val_accuracy": 0.879565772669221,
+      "seconds": 138.11726500000805
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.05217426680249256,
+      "train_accuracy": 0.983269065298448,
+      "val_loss": 0.3960194521876718,
+      "val_accuracy": 0.9095785440613027,
+      "seconds": 112.91137340012938
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.03285309749750193,
+      "train_accuracy": 0.9897383600497148,
+      "val_loss": 0.485295358496458,
+      "val_accuracy": 0.8984674329501916,
+      "seconds": 3121.8310026999097
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.024906744599891305,
+      "train_accuracy": 0.9921603620255585,
+      "val_loss": 0.20193658812961485,
+      "val_accuracy": 0.9519795657726692,
+      "seconds": 63.87934929993935
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.023173240132451436,
+      "train_accuracy": 0.9929889416488734,
+      "val_loss": 0.19605202129423974,
+      "val_accuracy": 0.9515964240102172,
+      "seconds": 113.46272630011663
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.014304008859198527,
+      "train_accuracy": 0.9958252334363746,
+      "val_loss": 0.20457779873636617,
+      "val_accuracy": 0.9551724137931035,
+      "seconds": 112.11524750012904
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.018428118929916085,
+      "train_accuracy": 0.9947098377896045,
+      "val_loss": 0.2707326305043438,
+      "val_accuracy": 0.9485312899106002,
+      "seconds": 109.87531889998354
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.016221454664878423,
+      "train_accuracy": 0.9948373115778069,
+      "val_loss": 0.2226482804272985,
+      "val_accuracy": 0.9524904214559387,
+      "seconds": 79.19685349985957
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.01789962799219802,
+      "train_accuracy": 0.9955702858599701,
+      "val_loss": 0.1328669564402923,
+      "val_accuracy": 0.9655172413793104,
+      "seconds": 66.74188129999675
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.012416359396983979,
+      "train_accuracy": 0.9964307339303355,
+      "val_loss": 0.19187330097649288,
+      "val_accuracy": 0.9610472541507025,
+      "seconds": 78.35384870017879
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.009863981157269185,
+      "train_accuracy": 0.9973230504477517,
+      "val_loss": 0.22799175751776596,
+      "val_accuracy": 0.9505747126436782,
+      "seconds": 80.42267980007455
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.012231157728085997,
+      "train_accuracy": 0.9964626023773862,
+      "val_loss": 0.17672471760338354,
+      "val_accuracy": 0.9624521072796934,
+      "seconds": 45.88364110002294
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.016929630353667915,
+      "train_accuracy": 0.9955384174129195,
+      "val_loss": 0.1746879105187233,
+      "val_accuracy": 0.9572158365261814,
+      "seconds": 86.43742790003307
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.00944615193333776,
+      "train_accuracy": 0.9971955766595494,
+      "val_loss": 0.2689292664594888,
+      "val_accuracy": 0.9476372924648787,
+      "seconds": 76.25379980006255
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.01125831655788264,
+      "train_accuracy": 0.9970999713183977,
+      "val_loss": 0.145768694671704,
+      "val_accuracy": 0.9681992337164751,
+      "seconds": 69.89833210012875
+    }
+  ],
+  "class_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "class_mapping": [
+    {
+      "id": 0,
+      "name_en": "Speed limit 20 km/h",
+      "name_fr": "Limitation à 20 km/h",
+      "category": "prohibitory",
+      "meaning_en": "Do not exceed 20 km/h.",
+      "meaning_fr": "Ne pas dépasser 20 km/h."
+    },
+    {
+      "id": 1,
+      "name_en": "Speed limit 30 km/h",
+      "name_fr": "Limitation à 30 km/h",
+      "category": "prohibitory",
+      "meaning_en": "Do not exceed 30 km/h.",
+      "meaning_fr": "Ne pas dépasser 30 km/h."
+    },
+    {
+      "id": 2,
+      "name_en": "Speed limit 50 km/h",
+      "name_fr": "Limitation à 50 km/h",
+      "category": "prohibitory",
+      "meaning_en": "Do not exceed 50 km/h.",
+      "meaning_fr": "Ne pas dépasser 50 km/h."
+    },
+    {
+      "id": 3,
+      "name_en": "Speed limit 60 km/h",
+      "name_fr": "Limitation à 60 km/h",
+      "category": "prohibitory",
+      "meaning_en": "Do not exceed 60 km/h.",
+      "meaning_fr": "Ne pas dépasser 60 km/h."
+    },
+    {
+      "id": 4,
+      "name_en": "Speed limit 70 km/h",
+      "name_fr": "Limitation à 70 km/h",
+      "category": "prohibitory",
+      "meaning_en": "Do not exceed 70 km/h.",
+      "meaning_fr": "Ne pas dépasser 70 km/h."
+    },
+    {
+      "id": 5,
+      "name_en": "Speed limit 80 km/h",
+      "name_fr": "Limitation à 80 km/h",
+      "category": "prohibitory",
+      "meaning_en": "Do not exceed 80 km/h.",
+      "meaning_fr": "Ne pas dépasser 80 km/h."
+    },
+    {
+      "id": 6,
+      "name_en": "End of speed limit 80 km/h",
+      "name_fr": "Fin de limitation à 80 km/h",
+      "category": "end_of_restriction",
+      "meaning_en": "The posted 80 km/h limit ends; other applicable limits remain.",
+      "meaning_fr": "La limitation à 80 km/h prend fin ; les autres limitations applicables restent valables."
+    },
+    {
+      "id": 7,
+      "name_en": "Speed limit 100 km/h",
+      "name_fr": "Limitation à 100 km/h",
+      "category": "prohibitory",
+      "meaning_en": "Do not exceed 100 km/h.",
+      "meaning_fr": "Ne pas dépasser 100 km/h."
+    },
+    {
+      "id": 8,
+      "name_en": "Speed limit 120 km/h",
+      "name_fr": "Limitation à 120 km/h",
+      "category": "prohibitory",
+      "meaning_en": "Do not exceed 120 km/h.",
+      "meaning_fr": "Ne pas dépasser 120 km/h."
+    },
+    {
+      "id": 9,
+      "name_en": "No passing",
+      "name_fr": "Interdiction de dépasser",
+      "category": "prohibitory",
+      "meaning_en": "Overtaking motor vehicles is prohibited, subject to local rules.",
+      "meaning_fr": "Dépassement des véhicules à moteur interdit, selon les règles locales."
+    },
+    {
+      "id": 10,
+      "name_en": "No passing for vehicles over 3.5 tonnes",
+      "name_fr": "Dépassement interdit aux véhicules de plus de 3,5 t",
+      "category": "prohibitory",
+      "meaning_en": "Vehicles over 3.5 tonnes must not overtake.",
+      "meaning_fr": "Les véhicules de plus de 3,5 tonnes ne doivent pas dépasser."
+    },
+    {
+      "id": 11,
+      "name_en": "Right of way at next intersection",
+      "name_fr": "Priorité à la prochaine intersection",
+      "category": "warning",
+      "meaning_en": "You have priority at the next intersection.",
+      "meaning_fr": "Vous avez la priorité à la prochaine intersection."
+    },
+    {
+      "id": 12,
+      "name_en": "Priority road",
+      "name_fr": "Route prioritaire",
+      "category": "priority",
+      "meaning_en": "Priority road; remain alert at intersections.",
+      "meaning_fr": "Route prioritaire ; rester vigilant aux intersections."
+    },
+    {
+      "id": 13,
+      "name_en": "Yield",
+      "name_fr": "Cédez le passage",
+      "category": "priority",
+      "meaning_en": "Give way to traffic on the priority road.",
+      "meaning_fr": "Céder le passage aux usagers de la voie prioritaire."
+    },
+    {
+      "id": 14,
+      "name_en": "Stop",
+      "name_fr": "Stop",
+      "category": "priority",
+      "meaning_en": "Come to a complete stop and give way.",
+      "meaning_fr": "Marquer un arrêt complet puis céder le passage."
+    },
+    {
+      "id": 15,
+      "name_en": "No vehicles",
+      "name_fr": "Circulation interdite",
+      "category": "prohibitory",
+      "meaning_en": "Vehicle traffic is prohibited in both directions.",
+      "meaning_fr": "Circulation des véhicules interdite dans les deux sens."
+    },
+    {
+      "id": 16,
+      "name_en": "Vehicles over 3.5 tonnes prohibited",
+      "name_fr": "Véhicules de plus de 3,5 t interdits",
+      "category": "prohibitory",
+      "meaning_en": "Vehicles over 3.5 tonnes may not enter.",
+      "meaning_fr": "Accès interdit aux véhicules de plus de 3,5 tonnes."
+    },
+    {
+      "id": 17,
+      "name_en": "No entry",
+      "name_fr": "Sens interdit",
+      "category": "prohibitory",
+      "meaning_en": "Do not enter from this direction.",
+      "meaning_fr": "Ne pas entrer dans ce sens."
+    },
+    {
+      "id": 18,
+      "name_en": "General caution",
+      "name_fr": "Danger général",
+      "category": "warning",
+      "meaning_en": "Unspecified danger ahead; slow down and observe.",
+      "meaning_fr": "Danger non précisé ; ralentir et observer."
+    },
+    {
+      "id": 19,
+      "name_en": "Dangerous curve left",
+      "name_fr": "Virage dangereux à gauche",
+      "category": "warning",
+      "meaning_en": "A dangerous left bend is ahead.",
+      "meaning_fr": "Virage dangereux à gauche à venir."
+    },
+    {
+      "id": 20,
+      "name_en": "Dangerous curve right",
+      "name_fr": "Virage dangereux à droite",
+      "category": "warning",
+      "meaning_en": "A dangerous right bend is ahead.",
+      "meaning_fr": "Virage dangereux à droite à venir."
+    },
+    {
+      "id": 21,
+      "name_en": "Double curve",
+      "name_fr": "Succession de virages",
+      "category": "warning",
+      "meaning_en": "A sequence of bends begins ahead.",
+      "meaning_fr": "Succession de virages à venir."
+    },
+    {
+      "id": 22,
+      "name_en": "Bumpy road",
+      "name_fr": "Chaussée déformée",
+      "category": "warning",
+      "meaning_en": "Uneven road surface ahead.",
+      "meaning_fr": "Chaussée irrégulière à venir."
+    },
+    {
+      "id": 23,
+      "name_en": "Slippery road",
+      "name_fr": "Chaussée glissante",
+      "category": "warning",
+      "meaning_en": "The road may be slippery.",
+      "meaning_fr": "Risque de chaussée glissante."
+    },
+    {
+      "id": 24,
+      "name_en": "Road narrows on the right",
+      "name_fr": "Chaussée rétrécie à droite",
+      "category": "warning",
+      "meaning_en": "The road narrows from the right.",
+      "meaning_fr": "La chaussée se rétrécit du côté droit."
+    },
+    {
+      "id": 25,
+      "name_en": "Road work",
+      "name_fr": "Travaux",
+      "category": "warning",
+      "meaning_en": "Road works ahead; watch for workers and temporary routing.",
+      "meaning_fr": "Travaux à venir ; surveiller les ouvriers et la signalisation temporaire."
+    },
+    {
+      "id": 26,
+      "name_en": "Traffic signals",
+      "name_fr": "Feux tricolores",
+      "category": "warning",
+      "meaning_en": "Traffic lights ahead.",
+      "meaning_fr": "Feux de circulation à venir."
+    },
+    {
+      "id": 27,
+      "name_en": "Pedestrians",
+      "name_fr": "Piétons",
+      "category": "warning",
+      "meaning_en": "Pedestrians may cross ahead.",
+      "meaning_fr": "Présence possible de piétons."
+    },
+    {
+      "id": 28,
+      "name_en": "Children crossing",
+      "name_fr": "Passage d’enfants",
+      "category": "warning",
+      "meaning_en": "Children may cross; reduce speed.",
+      "meaning_fr": "Des enfants peuvent traverser ; ralentir."
+    },
+    {
+      "id": 29,
+      "name_en": "Bicycles crossing",
+      "name_fr": "Débouché de cyclistes",
+      "category": "warning",
+      "meaning_en": "Cyclists may cross the road.",
+      "meaning_fr": "Des cyclistes peuvent traverser la route."
+    },
+    {
+      "id": 30,
+      "name_en": "Beware of ice or snow",
+      "name_fr": "Risque de verglas ou neige",
+      "category": "warning",
+      "meaning_en": "Ice or snow may reduce grip.",
+      "meaning_fr": "Neige ou verglas pouvant réduire l’adhérence."
+    },
+    {
+      "id": 31,
+      "name_en": "Wild animals crossing",
+      "name_fr": "Passage d’animaux sauvages",
+      "category": "warning",
+      "meaning_en": "Wild animals may cross the road.",
+      "meaning_fr": "Des animaux sauvages peuvent traverser."
+    },
+    {
+      "id": 32,
+      "name_en": "End of speed and passing limits",
+      "name_fr": "Fin des limitations de vitesse et de dépassement",
+      "category": "end_of_restriction",
+      "meaning_en": "Previous posted speed and passing restrictions end; general rules still apply.",
+      "meaning_fr": "Fin des restrictions signalées de vitesse et de dépassement ; les règles générales restent applicables."
+    },
+    {
+      "id": 33,
+      "name_en": "Turn right ahead",
+      "name_fr": "Direction obligatoire à droite",
+      "category": "mandatory",
+      "meaning_en": "Turn right at the indicated point.",
+      "meaning_fr": "Tourner à droite au point indiqué."
+    },
+    {
+      "id": 34,
+      "name_en": "Turn left ahead",
+      "name_fr": "Direction obligatoire à gauche",
+      "category": "mandatory",
+      "meaning_en": "Turn left at the indicated point.",
+      "meaning_fr": "Tourner à gauche au point indiqué."
+    },
+    {
+      "id": 35,
+      "name_en": "Ahead only",
+      "name_fr": "Tout droit obligatoire",
+      "category": "mandatory",
+      "meaning_en": "Continue straight ahead.",
+      "meaning_fr": "Continuer tout droit."
+    },
+    {
+      "id": 36,
+      "name_en": "Go straight or right",
+      "name_fr": "Tout droit ou à droite",
+      "category": "mandatory",
+      "meaning_en": "Continue straight or turn right.",
+      "meaning_fr": "Continuer tout droit ou tourner à droite."
+    },
+    {
+      "id": 37,
+      "name_en": "Go straight or left",
+      "name_fr": "Tout droit ou à gauche",
+      "category": "mandatory",
+      "meaning_en": "Continue straight or turn left.",
+      "meaning_fr": "Continuer tout droit ou tourner à gauche."
+    },
+    {
+      "id": 38,
+      "name_en": "Keep right",
+      "name_fr": "Contournement par la droite",
+      "category": "mandatory",
+      "meaning_en": "Pass to the right of the obstacle.",
+      "meaning_fr": "Passer à droite de l’obstacle."
+    },
+    {
+      "id": 39,
+      "name_en": "Keep left",
+      "name_fr": "Contournement par la gauche",
+      "category": "mandatory",
+      "meaning_en": "Pass to the left of the obstacle.",
+      "meaning_fr": "Passer à gauche de l’obstacle."
+    },
+    {
+      "id": 40,
+      "name_en": "Roundabout mandatory",
+      "name_fr": "Sens giratoire obligatoire",
+      "category": "mandatory",
+      "meaning_en": "Follow the indicated roundabout circulation direction.",
+      "meaning_fr": "Suivre le sens de circulation du giratoire."
+    },
+    {
+      "id": 41,
+      "name_en": "End of no passing",
+      "name_fr": "Fin d’interdiction de dépasser",
+      "category": "end_of_restriction",
+      "meaning_en": "The posted passing restriction ends.",
+      "meaning_fr": "Fin de l’interdiction signalée de dépasser."
+    },
+    {
+      "id": 42,
+      "name_en": "End of no passing for vehicles over 3.5 tonnes",
+      "name_fr": "Fin d’interdiction de dépasser pour les plus de 3,5 t",
+      "category": "end_of_restriction",
+      "meaning_en": "The passing restriction for vehicles over 3.5 tonnes ends.",
+      "meaning_fr": "Fin d’interdiction de dépasser pour les véhicules de plus de 3,5 tonnes."
+    }
+  ],
+  "preprocess": {
+    "size": 96,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "resize": "bilinear",
+    "crop": "whole_sign"
+  },
+  "args": {
+    "model": "classifier",
+    "data": "data",
+    "output": "models",
+    "epochs": 15,
+    "batch": 128,
+    "lr": 0.001,
+    "size": 640,
+    "seed": 42,
+    "device": "auto",
+    "resume": null
+  },
+  "manifest_sha256": "b0bb00fae07886a42c59aefed9f8c9ed9be20cf2ee820e5346f9281b785f62e2",
+  "transfer_source": "torchvision MobileNet_V3_Small_Weights.IMAGENET1K_V1",
+  "torch_version": "2.7.1+cu128"
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-10",
+  "change": "Restrict training CSV discovery to Final_Training; select only ClassId-bearing test ground truth.",
+  "regression_test": "test_data_preparation.PreparationTests: passed",
+  "gtsrb": {
+    "train": 31379,
+    "val": 7830,
+    "test": 12630
+  },
+  "gtsrb_integrity_issues": [],
+  "gtsdb": {
+    "boxes": {
+      "train": 712,
+      "val": 140,
+      "test": 361
+    },
+    "background_images": {
+      "train": 63,
+      "val": 31,
+      "test": 65
+    },
+    "image_counts": {
+      "train": 480,
+      "val": 120,
+      "test": 300
+    },
+    "seed": 42,
+    "split": "Official 0..599 development / 600..899 test; development grouped in adjacent blocks of 30. Sequence independence not guaranteed."
+  },
+  "verification": "Full local dataset preparation completed with a Python audit hook rejecting socket activity and child-process launches.",
+  "model_training": "Not run during this repair."
+}

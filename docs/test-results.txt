@@ -1,0 +1,25 @@
+test_official_detector_test_untouched (test_core.DataTests.test_official_detector_test_untouched) ... ok
+test_official_id_mapping (test_core.DataTests.test_official_id_mapping) ... ok
+test_track_splits_no_leakage_and_reproducible (test_core.DataTests.test_track_splits_no_leakage_and_reproducible) ... ok
+test_crop_clipping (test_core.GeometryTests.test_crop_clipping) ... ok
+test_invalid_annotations_fail_loudly (test_core.GeometryTests.test_invalid_annotations_fail_loudly) ... ok
+test_iou (test_core.GeometryTests.test_iou) ... ok
+test_single_pixel_and_round_trip (test_core.GeometryTests.test_single_pixel_and_round_trip) ... ok
+test_yolo_inclusive_full_frame (test_core.GeometryTests.test_yolo_inclusive_full_frame) ... ok
+test_eval_one_to_one_and_iou_rule (test_core.TrackerTests.test_eval_one_to_one_and_iou_rule) ... ok
+test_expiry_and_one_to_one (test_core.TrackerTests.test_expiry_and_one_to_one) ... ok
+test_tracks_do_not_mix_probabilities (test_core.TrackerTests.test_tracks_do_not_mix_probabilities) ... ok
+test_start_without_source_and_missing_models_stop_close (test_gui.GuiTests.test_start_without_source_and_missing_models_stop_close) ... ok
+test_saved_preprocessing_roundtrip_and_rgb (test_model.PreprocessingTests.test_saved_preprocessing_roundtrip_and_rgb) ... skipped 'torchvision unavailable: installation blocked by DNS'
+test_bad_frame (test_pipeline.PipelineTests.test_bad_frame) ... ok
+test_camera_release_and_disconnect (test_pipeline.PipelineTests.test_camera_release_and_disconnect) ... ok
+test_empty_detections (test_pipeline.PipelineTests.test_empty_detections) ... ok
+test_invalid_crops_discarded_and_safe_valid_crop (test_pipeline.PipelineTests.test_invalid_crops_discarded_and_safe_valid_crop) ... ok
+test_missing_models_actionable_no_download (test_pipeline.PipelineTests.test_missing_models_actionable_no_download) ... ok
+test_uncertain_and_margin (test_pipeline.PipelineTests.test_uncertain_and_margin) ... ok
+test_video_roundtrip_resources_and_dimensions (test_pipeline.PipelineTests.test_video_roundtrip_resources_and_dimensions) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.467s
+
+OK (skipped=1)
